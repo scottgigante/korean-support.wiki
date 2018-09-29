@@ -82,9 +82,11 @@ Eg: "My head is spinning" can be written "头昏" or "头昏眼花". If you know
 Silhouette also leaves out non-Korean characters. This will help you create notes for grammar forms. Eg, "The more A, the more B" can be written "越A越B“. Silhouetting will give "_A_B", which expresses clearly what you're trying to remember without revealing it.
 
 <a name="issues">
+
 ## Issues 
 
 <a name="unanswered question">
+
 ### I didn't find an answer to my question 
 
 Please ask it:
