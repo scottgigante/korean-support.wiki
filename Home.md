@@ -14,7 +14,7 @@ See also:
 
 * [Setup instructions](wiki/Setup-Instructions);
 * [Frequently Asked Questions](wiki/Frequently-asked-questions)
-* [Chinese Learning tips](wiki/Learning-Tips).
+* [Korean Learning tips](wiki/Learning-Tips).
 
 If you are having difficulties typing Korean characters, you may need to configure a Korean Input Method (IME) in your operating system. Here's how:
 * [on Windows](https://support.microsoft.com/en-us/help/130053/howto-how-to-use-hangeul-korean-windows-input-method-editor-ime)
