@@ -13,7 +13,6 @@ See also:
 ### Index :
 
 * [Setup instructions](wiki/Setup-Instructions);
-* [Templates documentation](wiki/Templates-documentation) to customize the default templates.
 * [Frequently Asked Questions](wiki/Frequently-asked-questions)
 * [Chinese Learning tips](wiki/Learning-Tips).
 * [Edit window behavior](wiki/Edit-Behavior).
