@@ -4,8 +4,8 @@ Welcome to the korean-support wiki!
 This is an add-on for the [Anki 2](http://ankisrs.net/) SRS software to help learners of Korean, built off the [Chinese Support Addon](https://github.com/ttempe/chinese-support-addon).
 
 See also:
-* the [Support forum](https://anki.tenderapp.com/discussions/add-ons/)
-* the [Development forum](https://anki.tenderapp.com/discussions/add-ons/)
+* the [Support forum](https://anki.tenderapp.com/discussions/add-ons/22781-korean-support-add-on)
+* the [Development forum](https://anki.tenderapp.com/discussions/add-ons/22783-korean-support-add-on-development)
 * the [Bug Tracker](https://github.com/scottgigante/korean-support/issues)
 
 ![Edit window](https://raw.githubusercontent.com/scottgigante/korean-support/master/edit_window_demo.png)
